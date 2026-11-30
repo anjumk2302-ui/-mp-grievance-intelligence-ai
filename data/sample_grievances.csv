@@ -1,0 +1,9 @@
+complaint_id,complaint_text,department,district,category,status
+1,Income certificate has not been issued,Revenue,Bhopal,Certificate Delay,Pending
+2,Mera income certificate abhi tak nahi bana hai,Revenue,Indore,Certificate Delay,Pending
+3,Street lights are not working,Municipal,Sagar,Infrastructure,Open
+4,Drinking water supply is irregular,Municipal,Bhopal,Water Supply,Open
+5,Water supply problem in our area,Municipal,Bhopal,Water Supply,Open
+6,Pension payment is delayed,Social Welfare,Indore,Pension,Pending
+7,My pension has not arrived,Social Welfare,Indore,Pension,Pending
+8,Road is damaged in our locality,Municipal,Sagar,Road Maintenance,Open
